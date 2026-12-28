@@ -2,7 +2,7 @@
   "name": "inside-an-ai-model",
   "private": true,
   "version": "1.0.0",
-  "description": "Inside an AI Model: From Raw Data to Intelligence — an interactive 3D tour of the AI model ecosystem",
+  "description": "A website that shows how a language model is built, step by step, in 3D.",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
