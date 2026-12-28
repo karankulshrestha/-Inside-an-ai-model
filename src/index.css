@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  /* the same values as config/colors.ts */
+  --color-page: #0a0c10;
+  --color-panel: #10131a;
+  --color-data: #6ba6ff;
+  --color-model: #4fd1b0;
+  --color-bad: #f2786b;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-page);
+  color: #e5e5e5;
+}
+
+/* numbers that change should not wobble */
+@utility tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+}
+
+input[type='range'] {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 24px;
+  background: transparent;
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--color-model) var(--filled, 0%), #3a404b var(--filled, 0%));
+}
+input[type='range']::-moz-range-track {
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--color-model) var(--filled, 0%), #3a404b var(--filled, 0%));
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5.5px;
+  border-radius: 50%;
+  background: var(--color-model);
+}
+input[type='range']::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-model);
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #404040 transparent;
+}
